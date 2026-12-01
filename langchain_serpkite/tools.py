@@ -412,12 +412,12 @@ _ASSISTANT_INFO: dict[str, tuple[str, str]] = {
     "chatgpt": (
         "ChatGPT",
         "Ask ChatGPT (chatgpt.com, logged out, searching the web) and get its answer with the sources "
-        "it cited and the products and places it showed: what ChatGPT tells people. Takes 10-90 s.",
+        "it cited and the products and places it showed: what ChatGPT tells people. Takes 10-120 s.",
     ),
     "gemini": (
         "Gemini",
         "Ask Google Gemini (gemini.google.com, logged out) and get its answer with the sources it "
-        "grounded on: what Gemini tells people. Takes 10-90 s.",
+        "grounded on: what Gemini tells people. Takes 10-120 s.",
     ),
     "copilot": (
         "Copilot",
