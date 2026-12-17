@@ -134,7 +134,7 @@ docs[0].metadata      # {"title", "link", "source", "position", "domain", "snipp
 ```
 
 - `include_content` (0-5) fetches the top N result pages as Markdown for +1 credit each.
-- `k` above 10 uses a deep search, which costs 7 credits for 100 results.
+- `k` above 10 uses a deep search: 1 credit per page of 10 results. Google web search shows about 30 results at most.
 - `time` limits results to the last hour, day, week, month or year.
 
 A minimal RAG chain:
